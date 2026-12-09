@@ -1,6 +1,6 @@
 DeskSnap Free - Freeware License
 
-Copyright (c) 2026 DeskSnap Inc. All rights reserved.
+Copyright (c) 2026 DeskSnap Software. All rights reserved.
 
 You may use DeskSnap Free at no charge, for personal or commercial purposes, on any number of your own computers.
 
