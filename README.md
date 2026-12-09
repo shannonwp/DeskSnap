@@ -8,11 +8,13 @@ DeskSnap is a small (~13 MB) portable Windows 11 app that sorts a messy Desktop 
 
 ## Download
 
-**[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.2.zip`. Extract it anywhere and double-click `DeskSnap-Free.exe`. There is no installer.
+**[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.3.zip`. Extract the whole zip anywhere, open the `DeskSnap-Free` folder and double-click `DeskSnap-Free.exe`. Keep the folder together (the program needs the files next to it). There is no installer.
 
 Requirements: Windows 11 (64-bit). Tested on Windows 11.
 
 > **Windows SmartScreen:** DeskSnap is an independent app and is not signed with a paid corporate certificate, so Windows may show "Windows protected your PC" the first time. Click **More info**, then **Run anyway**. You only need to do this once.
+>
+> **Antivirus:** DeskSnap is a small Python program packaged into a folder. New, unsigned programs are sometimes flagged by one or two antivirus engines by mistake. You can check the exact program file yourself: its SHA-256 is `042cceb80a2d9a2379749c49f25fefcc39321408f78645bf21404f6949718e6f` and its [VirusTotal report](https://www.virustotal.com/gui/file/042cceb80a2d9a2379749c49f25fefcc39321408f78645bf21404f6949718e6f) is public. DeskSnap works offline and is not code-signed yet.
 
 Each release includes a `SHA256SUMS.txt` file so you can verify your download.
 
