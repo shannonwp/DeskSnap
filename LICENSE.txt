@@ -1,0 +1,13 @@
+DeskSnap Free - Freeware License
+
+Copyright (c) 2026 shannonwp. All rights reserved.
+
+You may use DeskSnap Free at no charge, for personal or commercial purposes, on any number of your own computers.
+
+You may share the unmodified download (the original zip file, with this license) with others, free of charge.
+
+You may not: sell or charge for DeskSnap Free; modify, decompile or reverse engineer it; remove or alter its notices; or present it as your own work.
+
+DeskSnap Pro is a separate paid product with its own terms.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO THE FULLEST EXTENT PERMITTED BY LAW, THE AUTHOR IS NOT LIABLE FOR ANY CLAIM, DAMAGE OR LOSS ARISING FROM THE USE OF THE SOFTWARE. Back up important files before using any file-organizing tool.
