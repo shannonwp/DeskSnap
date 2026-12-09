@@ -4,7 +4,7 @@
 
 **Watch the demo:** https://youtu.be/nv0jNiiRu7w (the video shows the full Pro version; the free version cleans your Desktop only)
 
-DeskSnap is a small (~13 MB) portable Windows 11 app that sorts a messy Desktop into tidy folders, snaps leftover icons into neat columns, and lets you undo everything with one click. It works offline, with no account and no time limit.
+DeskSnap is a small (about 14 MB download) portable Windows 11 app that sorts a messy Desktop into tidy folders, snaps leftover icons into neat columns, and lets you undo everything with one click. It works offline, with no account and no time limit.
 
 ## Download
 
