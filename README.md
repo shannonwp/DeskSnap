@@ -1,12 +1,14 @@
 # DeskSnap Free: one-click Desktop cleanup for Windows 11
 
-[![Watch the DeskSnap demo on YouTube](https://img.youtube.com/vi/nv0jNiiRu7w/maxresdefault.jpg)](https://youtu.be/nv0jNiiRu7w)
+[![Watch the DeskSnap demo on YouTube](https://img.youtube.com/vi/f_x3Mpf8nWM/maxresdefault.jpg)](https://youtu.be/f_x3Mpf8nWM)
 
-**Watch the demo:** https://youtu.be/nv0jNiiRu7w (the video shows the full Pro version; the free version cleans your Desktop only)
+**Watch the demo:** https://youtu.be/f_x3Mpf8nWM (the video shows the full Pro version; the free version cleans your Desktop only)
 
 DeskSnap is a small (about 14 MB download) portable Windows 11 app that sorts a messy Desktop into tidy folders, snaps leftover icons into neat columns, and lets you undo everything with one click. It works offline, with no account and no time limit.
 
 ## Download
+
+Official website and downloads: **https://desksnaplabs.com**
 
 **[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.3.zip`. Extract the whole zip anywhere, open the `DeskSnap-Free` folder and double-click `DeskSnap-Free.exe`. Keep the folder together (the program needs the files next to it). There is no installer.
 
@@ -62,6 +64,7 @@ No spyware, no telemetry, no accounts. The app works fully offline. Settings and
 
 ## Also on
 
+- Website, guides and support: https://desksnaplabs.com
 - itch.io: https://shannonwp.itch.io/desksnap
 - Pro on Gumroad: https://shannonwave650.gumroad.com/l/desksnap
 
