@@ -8,6 +8,8 @@ DeskSnap is a small (about 14 MB download) portable Windows 11 app that sorts a 
 
 ## Download
 
+Official website and downloads: **https://desksnaplabs.com**
+
 **[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.3.zip`. Extract the whole zip anywhere, open the `DeskSnap-Free` folder and double-click `DeskSnap-Free.exe`. Keep the folder together (the program needs the files next to it). There is no installer.
 
 Requirements: Windows 11 (64-bit). Tested on Windows 11.
@@ -62,6 +64,7 @@ No spyware, no telemetry, no accounts. The app works fully offline. Settings and
 
 ## Also on
 
+- Website, guides and support: https://desksnaplabs.com
 - itch.io: https://shannonwp.itch.io/desksnap
 - Pro on Gumroad: https://shannonwave650.gumroad.com/l/desksnap
 
