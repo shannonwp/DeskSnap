@@ -1,5 +1,9 @@
 # DeskSnap Free: one-click Desktop cleanup for Windows 11
 
+**Get DeskSnap Labs from the Microsoft Store:** https://apps.microsoft.com/detail/9n2jtzwl06qj
+
+**Launch sale:** one purchase unlocks Pro in all four tools (DeskSnap, Bulk Renamer, Big & Old Files and Photo Sorter) for $19.99 through December 28, then $24.99.
+
 [![Watch the DeskSnap demo on YouTube](https://img.youtube.com/vi/f_x3Mpf8nWM/maxresdefault.jpg)](https://youtu.be/f_x3Mpf8nWM)
 
 **Watch the demo:** https://youtu.be/f_x3Mpf8nWM (the video shows the full Pro version; the free version cleans your Desktop only)
