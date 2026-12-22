@@ -1,22 +1,24 @@
-# DeskSnap Free: one-click Desktop cleanup for Windows 11
+# DeskSnap Labs Free: one-click Desktop cleanup for Windows 11
 
 [![Watch the DeskSnap demo on YouTube](https://img.youtube.com/vi/f_x3Mpf8nWM/maxresdefault.jpg)](https://youtu.be/f_x3Mpf8nWM)
 
 **Watch the demo:** https://youtu.be/f_x3Mpf8nWM (the video shows the full Pro version; the free version cleans your Desktop only)
 
-DeskSnap is a small (about 14 MB download) portable Windows 11 app that sorts a messy Desktop into tidy folders, snaps leftover icons into neat columns, and lets you undo everything with one click. It works offline, with no account and no time limit.
+DeskSnap Labs is a small (about 14 MB download) portable Windows 11 app that sorts a messy Desktop into tidy folders, snaps leftover icons into neat columns, and lets you undo everything with one click. It works offline, with no account and no time limit.
 
 ## Download
 
+Get DeskSnap Labs free from the Microsoft Store: **https://apps.microsoft.com/detail/9n2jtzwl06qj**
+
 Official website and downloads: **https://desksnaplabs.com**
 
-**[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.3.zip`. Extract the whole zip anywhere, open the `DeskSnap-Free` folder and double-click `DeskSnap-Free.exe`. Keep the folder together (the program needs the files next to it). There is no installer.
+**[Get the latest release](../../releases/latest)** and download `DeskSnap-Free-Windows_V1.3.1.zip`. Extract the whole zip anywhere, open the `DeskSnap-Free` folder and double-click `DeskSnap-Free.exe`. Keep the folder together (the program needs the files next to it). There is no installer.
 
 Requirements: Windows 11 (64-bit). Tested on Windows 11.
 
-> **Windows SmartScreen:** DeskSnap is an independent app and is not signed with a paid corporate certificate, so Windows may show "Windows protected your PC" the first time. Click **More info**, then **Run anyway**. You only need to do this once.
+> **Windows SmartScreen:** The portable zip build of DeskSnap Labs is an independent app and is not signed with a paid corporate certificate, so Windows may show "Windows protected your PC" the first time. Click **More info**, then **Run anyway**. You only need to do this once.
 >
-> **Antivirus:** DeskSnap is a small Python program packaged into a folder. New, unsigned programs are sometimes flagged by one or two antivirus engines by mistake. You can check the exact program file yourself: its SHA-256 is `042cceb80a2d9a2379749c49f25fefcc39321408f78645bf21404f6949718e6f` and its [VirusTotal report](https://www.virustotal.com/gui/file/042cceb80a2d9a2379749c49f25fefcc39321408f78645bf21404f6949718e6f) is public. DeskSnap works offline and is not code-signed yet.
+> **Antivirus:** The portable zip build of DeskSnap Labs is a small Python program packaged into a folder. New, unsigned programs are sometimes flagged by one or two antivirus engines by mistake. You can check the exact program file yourself: its SHA-256 is `5003f53597bebaed6fa5a8bcfb014b5713a367b8fac4d7aa88aede2ed4f400d0`. The release page also lists `SHA256SUMS.txt` for the zip. DeskSnap works offline and is not code-signed yet.
 
 Each release includes a `SHA256SUMS.txt` file so you can verify your download.
 
@@ -31,7 +33,7 @@ Each release includes a `SHA256SUMS.txt` file so you can verify your download.
 
 ## Free vs. Pro
 
-| | **Free** (this download) | **Pro** ($9.99, one-time) |
+| | **Free** (this download) | **Pro** (one-time, $24.99; launch price $19.99 through December 28) |
 |---|---|---|
 | Clean your Desktop | Yes | Yes |
 | Preview, Undo, Tidy Icons | Yes | Yes |
@@ -41,7 +43,7 @@ Each release includes a `SHA256SUMS.txt` file so you can verify your download.
 
 In the free app the Pro features are visible but greyed out and marked **(Pro)**. There is one "Upgrade to Pro" button. There are no pop-ups at startup, and the app only opens a web page if you click that button and choose Yes.
 
-**[Get DeskSnap Pro on Gumroad](https://shannonwave650.gumroad.com/l/desksnap)** (one-time payment, no subscription)
+**[Get DeskSnap Labs Pro in the Microsoft Store](https://apps.microsoft.com/detail/9n2jtzwl06qj)** (one optional add-on that unlocks Pro in all four tools, one-time payment, no subscription)
 
 ## Screenshots
 
@@ -66,7 +68,7 @@ No spyware, no telemetry, no accounts. The app works fully offline. Settings and
 
 - Website, guides and support: https://desksnaplabs.com
 - itch.io: https://shannonwp.itch.io/desksnap
-- Pro on Gumroad: https://shannonwave650.gumroad.com/l/desksnap
+- Pro and the free Store version: https://apps.microsoft.com/detail/9n2jtzwl06qj
 
 ## License
 
